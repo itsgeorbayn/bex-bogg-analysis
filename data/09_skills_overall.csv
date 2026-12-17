@@ -1,0 +1,4 @@
+name,c,proportion,wr,ci_low,ci_high,avg_level_of_4th_point
+bex_cosmic_horrors,236729,0.513,0.460,0.458,0.462,7.6
+bex_shriek,203467,0.441,0.464,0.462,0.466,7.6
+bex_eldritch_grasp,21624,0.047,0.441,0.435,0.448,10.6
